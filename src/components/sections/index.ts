@@ -1,0 +1,13 @@
+export { Hero } from "./hero";
+export { TargetAudience } from "./target-audience";
+export { WhatIsAI } from "./what-is-ai";
+export { Program } from "./program";
+export { Benefits } from "./benefits";
+export { Pricing } from "./pricing";
+export { Author } from "./author";
+export { Testimonials } from "./testimonials";
+export { FAQ } from "./faq";
+export { WhyNow } from "./why-now";
+export { CTA } from "./cta";
+export { Contact } from "./contact";
+export { Footer } from "./footer";
