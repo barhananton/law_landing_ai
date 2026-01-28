@@ -89,7 +89,7 @@ export function Pricing() {
                 </CardContent>
                 <CardFooter className="flex flex-col gap-3">
                   <Button
-                    className={`w-full ${plan.popular ? "gradient-primary hover:opacity-90" : ""}`}
+                    className={`w-full ${plan.popular ? "gradient-primary hover:opacity-90 text-white" : "hover:bg-primary/25 hover:text-white hover:border-primary/50"}`}
                     variant={plan.popular ? "default" : "outline"}
                     size="lg"
                     onClick={() => openModal(plan.name)}

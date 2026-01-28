@@ -101,7 +101,7 @@ export function Program() {
                 <TabsTrigger
                   key={day.id}
                   value={day.id}
-                  className="data-[state=active]:gradient-primary data-[state=active]:text-primary-foreground px-4 py-2 rounded-lg"
+                  className="px-4 py-2 rounded-lg data-[state=inactive]:text-muted-foreground data-[state=active]:bg-gradient-to-r data-[state=active]:from-primary data-[state=active]:to-accent data-[state=active]:!text-white data-[state=active]:border-0 data-[state=active]:shadow-md hover:data-[state=inactive]:bg-white/10 hover:data-[state=inactive]:text-foreground"
                 >
                   День {day.number}
                 </TabsTrigger>
@@ -136,9 +136,9 @@ export function Program() {
                     <div className="grid md:grid-cols-2 gap-6">
                       <div>
                         <h4 className="font-semibold mb-4 text-lg">Темы дня:</h4>
-                        <Accordion type="single" collapsible className="w-full">
+                        <Accordion type="single" collapsible defaultValue="topics" className="w-full">
                           <AccordionItem value="topics" className="border-none">
-                            <AccordionTrigger className="hover:no-underline py-2">
+                            <AccordionTrigger className="hover:no-underline py-2 text-foreground hover:text-foreground">
                               Показать все темы ({day.topics.length})
                             </AccordionTrigger>
                             <AccordionContent>
